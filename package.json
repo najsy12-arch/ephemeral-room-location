@@ -1,0 +1,11 @@
+{
+  "name": "ephemeral-room-location",
+  "version": "0.1.0",
+  "description": "In-memory, opt-in, short-lived same-room map markers.",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "exports": "./index.mjs",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" }
+}
